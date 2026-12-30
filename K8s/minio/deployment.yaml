@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: minio
+  namespace: minio
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: minio
+  template:
+    metadata:
+      labels:
+        app: minio
+    spec:
+      containers:
+        - name: s3
+          # MinIO/Bitnami images removed from Docker Hub; S3 Mock is S3-compatible for DVC.
+          image: adobe/s3mock:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 9090
+              name: http
+          env:
+            - name: initialBuckets
+              value: "dvc-data,mlflow-artifacts"
+          readinessProbe:
+            tcpSocket:
+              port: 9090
+            initialDelaySeconds: 5
+            periodSeconds: 5
+          livenessProbe:
+            tcpSocket:
+              port: 9090
+            initialDelaySeconds: 15
+            periodSeconds: 10

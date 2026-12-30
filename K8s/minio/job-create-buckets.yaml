@@ -1,0 +1,38 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: minio-create-buckets
+  namespace: minio
+spec:
+  ttlSecondsAfterFinished: 300
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: aws-cli
+          image: public.ecr.aws/aws-cli/aws-cli:2.22.35
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - secretRef:
+                name: minio-root
+          env:
+            - name: AWS_ACCESS_KEY_ID
+              valueFrom:
+                secretKeyRef:
+                  name: minio-root
+                  key: MINIO_ROOT_USER
+            - name: AWS_SECRET_ACCESS_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: minio-root
+                  key: MINIO_ROOT_PASSWORD
+          command:
+            - /bin/sh
+            - -c
+            - |
+              set -e
+              EP=http://minio.minio.svc.cluster.local:9000
+              aws --endpoint-url "$EP" s3 mb s3://dvc-data || true
+              aws --endpoint-url "$EP" s3 mb s3://mlflow-artifacts || true
+              aws --endpoint-url "$EP" s3 ls
+              echo done
