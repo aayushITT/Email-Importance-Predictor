@@ -1,0 +1,7 @@
+{
+  "from": "alerts@bank.example",
+  "subject": "URGENT: action required on your account",
+  "body_text": "Your account will be suspended unless you verify within 24 hours.",
+  "has_attachment": false,
+  "received_at": "2026-12-30T09:00:00Z"
+}

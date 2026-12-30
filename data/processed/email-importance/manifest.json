@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-30T02:31:46.351483Z",
+  "corpus": "Ling-Spam bare (Androutsopoulos et al., ECML 2000)",
+  "split_policy": "Official 10-fold: part1-9 train, part10 test",
+  "api_fields_for_post": [
+    "from",
+    "subject",
+    "body_text",
+    "has_attachment",
+    "received_at"
+  ],
+  "label_fields_do_not_post": [
+    "importance",
+    "importance_label",
+    "is_serious",
+    "source",
+    "split",
+    "is_spam_corpus",
+    "id"
+  ],
+  "train_count": 2602,
+  "test_count": 291,
+  "files": {
+    "train_jsonl": "data\\processed\\email-importance\\email_importance_train.jsonl",
+    "test_jsonl": "data\\processed\\email-importance\\email_importance_test.jsonl",
+    "train_gz": "data\\processed\\email-importance\\email_importance_train.jsonl.gz",
+    "test_gz": "data\\processed\\email-importance\\email_importance_test.jsonl.gz"
+  }
+}

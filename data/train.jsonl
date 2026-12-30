@@ -1,0 +1,20 @@
+{"id": "train-1", "subject": "Free lottery winner click now", "body_text": "You won millions. Send wire transfer today.", "importance": 0, "importance_label": "low", "split": "train"}
+{"id": "train-2", "subject": "Claim your prize", "body_text": "Click here for free gift card. Limited offer.", "importance": 0, "importance_label": "low", "split": "train"}
+{"id": "train-3", "subject": "UNSUBSCRIBE newsletter", "body_text": "Weekly deals on shoes and coupons.", "importance": 0, "importance_label": "low", "split": "train"}
+{"id": "train-4", "subject": "Make money fast", "body_text": "Work from home earn $5000 per week guaranteed.", "importance": 0, "importance_label": "low", "split": "train"}
+{"id": "train-5", "subject": "Team lunch Friday", "body_text": "We are ordering pizza at noon. Reply with your choice.", "importance": 1, "importance_label": "normal", "split": "train"}
+{"id": "train-6", "subject": "Standup notes", "body_text": "Yesterday I fixed the login bug. Today I will review PRs.", "importance": 1, "importance_label": "normal", "split": "train"}
+{"id": "train-7", "subject": "FYI: doc updated", "body_text": "The onboarding doc in Confluence has a new section.", "importance": 1, "importance_label": "normal", "split": "train"}
+{"id": "train-8", "subject": "Coffee chat", "body_text": "Are you free at 3pm for a quick intro?", "importance": 1, "importance_label": "normal", "split": "train"}
+{"id": "train-9", "subject": "Project status", "body_text": "No blockers this week. Tests are green on main.", "importance": 1, "importance_label": "normal", "split": "train"}
+{"id": "train-10", "subject": "URGENT action required", "body_text": "Verify your account within 24 hours.", "importance": 2, "importance_label": "important", "split": "train"}
+{"id": "train-11", "subject": "Board meeting deadline Friday", "body_text": "Please confirm you can deliver integration tests by end of week.", "importance": 2, "importance_label": "important", "split": "train"}
+{"id": "train-12", "subject": "Invoice due today", "body_text": "Payment must arrive by 5pm or service will pause.", "importance": 2, "importance_label": "important", "split": "train"}
+{"id": "train-13", "subject": "Security alert", "body_text": "Immediate action required: reset your password now.", "importance": 2, "importance_label": "important", "split": "train"}
+{"id": "train-14", "subject": "CEO review tomorrow", "body_text": "Send the final deck tonight. This is time sensitive.", "importance": 2, "importance_label": "important", "split": "train"}
+{"id": "train-15", "subject": "Legal notice deadline", "body_text": "Respond to the contract review before Thursday.", "importance": 2, "importance_label": "important", "split": "train"}
+{"id": "train-16", "subject": "Spam sale", "body_text": "Buy cheap meds online no prescription needed.", "importance": 0, "importance_label": "low", "split": "train"}
+{"id": "train-17", "subject": "Holiday party", "body_text": "Save the date for December party at the office.", "importance": 1, "importance_label": "normal", "split": "train"}
+{"id": "train-18", "subject": "Deploy tonight", "body_text": "Production release at 10pm. Please be on call.", "importance": 2, "importance_label": "important", "split": "train"}
+{"id": "train-19", "subject": "Phishing attempt", "body_text": "Your bank account suspended click link verify.", "importance": 0, "importance_label": "low", "split": "train"}
+{"id": "train-20", "subject": "Parking reminder", "body_text": "Visitor parking is lot B this week only.", "importance": 1, "importance_label": "normal", "split": "train"}

@@ -1,0 +1,5 @@
+curl -sS -X POST http://127.0.0.1:5001/predict \
+  -H "Content-Type: application/json" \
+  -d "{\"from\":\"alerts@example.com\",\"subject\":\"URGENT action required\",\"body_text\":\"Verify your account within 24 hours.\",\"has_attachment\":false}"
+{"importance":0,"importance_label":"low","is_serious":false}
+

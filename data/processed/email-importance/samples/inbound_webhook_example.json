@@ -1,0 +1,14 @@
+{
+  "provider": "example-inbound",
+  "message_id": "<abc@mail.example>",
+  "received_at": "2026-12-30T09:15:00Z",
+  "envelope": {
+    "from": "team@company.example",
+    "to": ["you@company.example"]
+  },
+  "headers": {
+    "subject": "Project deadline moved to Friday"
+  },
+  "body_text": "Please confirm you can deliver the integration tests by end of week.",
+  "has_attachment": false
+}

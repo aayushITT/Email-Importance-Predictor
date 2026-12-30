@@ -1,0 +1,7 @@
+{"id": "test-1", "subject": "Free lottery winner click now", "body_text": "You won millions send money wire transfer.", "importance": 0, "importance_label": "low", "split": "test"}
+{"id": "test-2", "subject": "URGENT action required", "body_text": "Verify your account within 24 hours.", "importance": 2, "importance_label": "important", "split": "test"}
+{"id": "test-3", "subject": "Board meeting deadline Friday", "body_text": "Please confirm you can deliver the integration tests by end of week.", "importance": 2, "importance_label": "important", "split": "test"}
+{"id": "test-4", "subject": "Team sync", "body_text": "Agenda for Monday: roadmap and hiring.", "importance": 1, "importance_label": "normal", "split": "test"}
+{"id": "test-5", "subject": "Winner selected", "body_text": "You are our lucky customer claim reward now.", "importance": 0, "importance_label": "low", "split": "test"}
+{"id": "test-6", "subject": "Payroll question", "body_text": "Can you approve my timesheet by EOD?", "importance": 1, "importance_label": "normal", "split": "test"}
+{"id": "test-7", "subject": "Server outage", "body_text": "Production is down. Join war room now.", "importance": 2, "importance_label": "important", "split": "test"}
