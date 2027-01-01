@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: email-importance-api
+  namespace: email-ml
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: email-importance-api
+  template:
+    metadata:
+      labels:
+        app: email-importance-api
+    spec:
+      containers:
+        - name: api
+          image: local/email-importance-api:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 5001
+          env:
+            - name: PORT
+              value: "5001"
+            - name: MODEL_PATH
+              value: /app/artifacts/model.pkl
+            - name: ALLOW_TRAIN_ON_STARTUP
+              value: "false"
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 5001
+            initialDelaySeconds: 5
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 5001
+            initialDelaySeconds: 10
+            periodSeconds: 15

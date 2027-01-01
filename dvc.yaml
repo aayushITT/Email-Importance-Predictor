@@ -1,0 +1,10 @@
+stages:
+  train:
+    cmd: python train.py
+    deps:
+      - train.py
+      - data/train.jsonl
+      - data/test.jsonl
+    outs:
+      - artifacts/model.pkl
+      - artifacts/metrics.json

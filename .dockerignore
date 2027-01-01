@@ -1,0 +1,14 @@
+.venv
+.git
+.dvc
+__pycache__
+*.pyc
+data/raw
+K8s/minio/secret.yaml
+k8s/minio/secret.yaml
+.mlflow-port-forward.*
+**/*.md
+docs/
+scripts/
+k8s/
+notebooks/

@@ -35,3 +35,14 @@ curl -sS -X POST http://127.0.0.1:5001/predict \
 ```
 
 POST body: only `subject` and `body_text` are required.
+
+## On kind (after `./scripts/setup-api-kind.sh`)
+
+```bash
+curl -sS http://127.0.0.1:5001/health
+curl -sS -X POST http://127.0.0.1:5001/predict \
+  -H "Content-Type: application/json" \
+  -d @data/processed/email-importance/samples/classify_request_example.json
+```
+
+(Or use the JSON examples above; host **5001** = API, **5000** = MLflow UI.)

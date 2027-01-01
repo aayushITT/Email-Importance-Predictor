@@ -22,3 +22,9 @@ nodes:
       - containerPort: 30901
         hostPort: 9001
         protocol: TCP
+      - containerPort: 30500
+        hostPort: 5000
+        protocol: TCP
+      - containerPort: 30501
+        hostPort: 5001
+        protocol: TCP

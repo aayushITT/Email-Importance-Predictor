@@ -3,4 +3,6 @@ artifacts/
 __pycache__/
 *.pyc
 .git/credentials
+.mlflow-port-forward.pid
+.mlflow-port-forward.log
 K8s/minio/secret.yaml
